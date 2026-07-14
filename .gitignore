@@ -1,0 +1,6 @@
+# Local server runtime files
+server.log
+server.pid
+
+# macOS
+.DS_Store
